@@ -1,0 +1,1 @@
+[Home](https://github.com/zoldgabor/fuszerkert/wiki) | [Fejlesztői dokumentáció](https://github.com/zoldgabor/fuszerkert/wiki/Haszn%C3%A1lati-dokument%C3%A1ci%C3%B3) | [Felhasználói dokumentáció](https://github.com/zoldgabor/fuszerkert/wiki/Haszn%C3%A1lati-dokument%C3%A1ci%C3%B3)
