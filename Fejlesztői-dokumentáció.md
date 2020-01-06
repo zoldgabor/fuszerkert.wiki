@@ -48,8 +48,7 @@ Számláló változó, hogy nyomon lehessen követni, hogy hányadik körnél j�
 Logikai változó arra az esetre, ha meg kell szakítani a folyamatot.
 
 A szoftver loop része logikailag a következő részekből áll:
-![loop.png](https://raw.githubusercontent.com/zoldgabor/fuszerkert/master/loop.png)
-Az ábra [ezen](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=loop.drawio#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1YvC_tWy0aGjU-ZZ4-uvNeKk_aLw3JWME%26export%3Ddownload) a linken nagyban is megtekinthető.
+![loop.png](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=loop.drawio#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1YvC_tWy0aGjU-ZZ4-uvNeKk_aLw3JWME%26export%3Ddownload) a linken nagyban is megtekinthető.
 ## Felhasznált eszközök
 ### Mikrokontroller
 * [Arduino Uno Rev 3](https://www.datasheetarchive.com/pdf/download.php?id=cb58ee036f786728c42e17653be19910b08b83&type=P&term=arduino%2520uno)
