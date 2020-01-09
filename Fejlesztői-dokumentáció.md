@@ -35,16 +35,21 @@ A pumpCooldown változó azért kell, hogy ennyi un. kört egy locsolás után v
 A pumpCounter változóval szabályozható, hogy hány un. körig tartson egy locsolás.
 * long duration;//declare value for the duration of the Distance Measuring Ranging Transducer Sensor
 * int distance;//declare value for the distance of the Distance Measuring Ranging Transducer Sensor
+
 (Ez a két változó az ultrahangos távolságméréshez kell.)
 * bool locsol=false;
+
 (Logikai érték annak a vizsgálatára, hogy az adott körben kell-e locsolni.)
 * int counter=0; //Simply a counter for how many "rounds" the loop has been working
+
 (Számláló változó, hogy nyomon lehessen követni, hogy hányadik körnél járunk.)
 * bool stopItNow=true;//Bool value for interrupting the process
+
 (Logikai változó arra az esetre, ha meg kell szakítani a folyamatot.)
 
 A szoftver loop része logikailag a következő részekből áll:
 ![loop.png](https://raw.githubusercontent.com/zoldgabor/fuszerkert/master/kepek/loopv2.2.png)
+
 A kép [ezen](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=loop.drawio#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1YvC_tWy0aGjU-ZZ4-uvNeKk_aLw3JWME%26export%3Ddownload) a linken nagyban is megtekinthető.
 ## Felhasznált eszközök
 ### Mikrokontroller
