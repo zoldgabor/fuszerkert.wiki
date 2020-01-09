@@ -56,7 +56,7 @@ A kép [ezen](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layer
 ### Szenzorok
 * [Soil Moisture Sensor](https://www.jaycar.com.au/medias/sys_master/images/9309802266654/XC4604-arduino-compatible-soil-moisture-sensor-moduleImageMain-515.jpg)
 * [Ultrasonic distance sensor](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf)
-* [Light sensor](https://github.com/zoldgabor/fuszerkert/blob/master/kepek/fenyszenzor.png)
+* [Light sensor](https://raw.githubusercontent.com/zoldgabor/fuszerkert/master/kepek/fenyszenzor.png)
 * *  [Light resistor](https://www.hestore.hu/prod_10036399.html)
 ### Egyéb board-ok
 * [4 elemes relé modul](https://www.banggood.com/5V-4-Channel-Relay-Module-For-Arduino-PIC-ARM-DSP-AVR-MSP430-Blue-p-87987.html?rmmds=buy&cur_warehouse=CN)
