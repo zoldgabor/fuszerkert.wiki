@@ -30,9 +30,9 @@ A három soilVal változó szolgál majd a nedvességértékek kiolvasásához. 
 * int pumpCooldown=5;//Initialize value for how many "rounds" the pump wait until starting to work
 * int pumpCounter=10;//Initialize value for how many "rounds" the pump works before turning off
 
-A soilCooldown változó arra kell, hogy hány un. körönként mérje meg a növények földjének nedvességértékét.
-A pumpCooldown változó azért kell, hogy ennyi un. kört egy locsolás után várjon.
-A pumpCounter változóval szabályozható, hogy hány un. körig tartson egy locsolás.
+A soilCooldown változó arra kell, hogy hány ún. körönként mérje meg a növények földjének nedvességértékét.
+A pumpCooldown változó azért kell, hogy ennyi ún. kört egy locsolás után várjon.
+A pumpCounter változóval szabályozható, hogy hány ún. körig tartson egy locsolás.
 * long duration;//declare value for the duration of the Distance Measuring Ranging Transducer Sensor
 * int distance;//declare value for the distance of the Distance Measuring Ranging Transducer Sensor
 
