@@ -20,7 +20,7 @@ Illetve az alábbiakat használja kimenetként:
 ## Környezet
 A szoftver egy Arduino Uno-n fut az arduino nyelven amely egy C/C++ alapú programozási nyelv. A fordító egy arduino IDE nevű program, ami egy Java nyelven írt fejlesztőkörnyezet.
 ## A program terve
-Egy arduino program alapjáraton két függvényből áll, egy void setup()-ból és egy void main()-ből. Ezektől függeltlenül vannak felvéve globális változóként a pin-definiálások, illetve néhány egyéb globális változó deklarálás. Ezek a változók a következők:
+Egy arduino program alapvetően két függvényből áll, egy void setup()-ból és egy void main()-ből. Ezektől függeltlenül vannak felvéve globális változóként a pin-definiálások, illetve néhány egyéb globális változó deklarálás. Ezek a változók a következők:
 * int soilVal1 = 0; //Initialize value for storing moisture value
 * int soilVal2 = 0; //Initialize value for storing moisture value
 * int soilVal3 = 0; //Initialize value for storing moisture value 
