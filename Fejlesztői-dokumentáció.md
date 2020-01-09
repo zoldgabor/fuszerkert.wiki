@@ -1,4 +1,3 @@
-<resource name = "JustifyFull">
 # Az automata fűszerkert fejlesztői dokumentációja
 ## A feladat
 A választott feladat az volt, hogy három növény öntözése és fénykezelése legyen megoldva. Ehhez Arduino Uno mikrokontrollert alkalmaztam. A program az előbb említett eszközön a következő portjait használja bemenetként:
@@ -88,4 +87,4 @@ Az prototípusnál két nyomtatópapír dobozt ragasztottam össze és a dobozte
 Az új doboz már préselt és díszfóliázott fából készült, merevítésnek pedig tömör fenyő léceket használtam. A vezérlést mindenképpen a dobozhoz akartam rögzíteni így alakult ki végül az az ötlet, hogy a vezérlést a dobozon belülre a növényektől elkülönítve tároljam. Ehhez az kellett, hogy a doboz úgy 20 cm-el szélesebb legyen, Így az egyetlen ami különálló lett a doboztól az a táp illetve a víztartály lett. víztartálynak egy fedeles ételtárolóedényt használtam ([ezen tárolószett legnagyobbikát](https://www.ikea.com/us/en/images/products/pruta-food-container-set-of-17-transparent-green__0711382_PE728174_S5.JPG)), a tápot pedig [3 A-esre](https://www.mentavill.hu/catalog/details/21208?search_keyword=LED%20T%C3%81PEGYS%C3%89G%20%2036W%2012V%20DC) cseréltem, így megszűnt a fentebb említett probléma.
 
 ## Teszteredmények
-A tesztek eredményeit, illetve a projekttel kapcsolatos néhány képet [ezen](https://github.com/zoldgabor/fuszerkert/issues) a linken lehet elérni.</resource>
+A tesztek eredményeit, illetve a projekttel kapcsolatos néhány képet [ezen](https://github.com/zoldgabor/fuszerkert/issues) a linken lehet elérni.
