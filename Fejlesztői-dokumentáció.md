@@ -1,6 +1,6 @@
 # Az automata fűszerkert fejlesztői dokumentációja
 ## A feladat
-A választott feladat az volt, hogy három növény öntözése és fénykezelése legyen megoldva. Ehhez Arduino Uno mikrokontrollert használtam. A program az arduino következő portjait használja bemenetként:
+A választott feladat az volt, hogy három növény öntözése és fénykezelése legyen megoldva. Ehhez Arduino Uno mikrokontrollert alkalmaztam. A program az előbb említett eszközön a következő portjait használja bemenetként:
 * const int soilPin1 = _**A1**_;//Initialize a variable for the soil moisture sensor no. 1
 * const int soilPin2 = _**A2**_;//Initialize a variable for the soil moisture sensor no. 2
 * const int soilPin3 = _**A3**_;//Initialize a variable for the soil moisture sensor no. 3
