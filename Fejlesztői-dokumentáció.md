@@ -25,7 +25,7 @@ Egy arduino program alapjáraton két függvényből áll, egy void setup()-ból
 * int soilVal2 = 0; //Initialize value for storing moisture value
 * int soilVal3 = 0; //Initialize value for storing moisture value 
 
-A három soilVal változók szolgálnak majd a nedvességértékek kiolvasásához. A 0-ás kezdőérték azért kellet, hogy amikor a az arduino a soros porton először kiírja ezen változók értékét, ne memóriaszemét jelenjen meg.
+A három soilVal változó szolgál majd a nedvességértékek kiolvasásához. A 0-ás kezdőérték azért kellett, hogy amikor az arduino a soros porton először kiírja ezen változók értékét, ne memóriaszemét jelenjen meg.
 * int soilCooldown=4;//Initialize value for how many "rounds" the moisture sensor wait until getting the sensor data
 * int pumpCooldown=5;//Initialize value for how many "rounds" the pump wait until starting to work
 * int pumpCounter=10;//Initialize value for how many "rounds" the pump works before turning off
@@ -35,17 +35,13 @@ A pumpCooldown változó azért kell, hogy ennyi un. kört egy locsolás után v
 A pumpCounter változóval szabályozható, hogy hány un. körig tartson egy locsolás.
 * long duration;//declare value for the duration of the Distance Measuring Ranging Transducer Sensor
 * int distance;//declare value for the distance of the Distance Measuring Ranging Transducer Sensor
-
-Ez a két változó az ultrahangos távolságméréshez kell.
+(Ez a két változó az ultrahangos távolságméréshez kell.)
 * bool locsol=false;
-
-Logikai érték annak a vizsgálatára, hogy az adott körben kell-e locsolni.
+(Logikai érték annak a vizsgálatára, hogy az adott körben kell-e locsolni.)
 * int counter=0; //Simply a counter for how many "rounds" the loop has been working
-
-Számláló változó, hogy nyomon lehessen követni, hogy hányadik körnél járunk.
+(Számláló változó, hogy nyomon lehessen követni, hogy hányadik körnél járunk.)
 * bool stopItNow=true;//Bool value for interrupting the process
-
-Logikai változó arra az esetre, ha meg kell szakítani a folyamatot.
+(Logikai változó arra az esetre, ha meg kell szakítani a folyamatot.)
 
 A szoftver loop része logikailag a következő részekből áll:
 ![loop.png](https://raw.githubusercontent.com/zoldgabor/fuszerkert/master/kepek/loopv2.2.png)
@@ -71,7 +67,7 @@ Az áramkör a következőképpen épül fel:
 
 ![aramkor](https://raw.githubusercontent.com/zoldgabor/fuszerkert/master/kepek/fuszerkert_bb.png)
 
-Az áramkört [ezen](https://github.com/zoldgabor/fuszerkert/blob/master/fuszerkert.fzz) a linken .fzz fájlként is letölthető. 
+Az áramkör [ezen](https://github.com/zoldgabor/fuszerkert/blob/master/fuszerkert.fzz) a linken .fzz fájlként is letölthető. 
 ### Magyarázat az áramkörhöz
 Az áramkört a [Frizting](https://fritzing.org/home/) nevű alkalmazással készítettem, aminek sajnos voltak hiányosságai, ezért kénytelen voltam néhány helyen a nem megfelelő, de logikailag helyes eszközzel helyettesíteni. Ezek a következők:
 * Az általam használt nedvességérzékelők vezérlése egybe van építve magával a szenzorral, a programban csak külön-külön találtam meg őket.
